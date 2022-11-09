@@ -5,7 +5,7 @@ Welcome to the choices-choices-the-tech-stack wiki!
 * 📐 [Ontwerp](https://github.com/EmonaSantiago/choices-choices-the-tech-stack/wiki/Ontwerp%E2%9C%8D%EF%B8%8F%F0%9F%8E%A8)
 * 👀 [Analyse](https://github.com/EmonaSantiago/choices-choices-the-tech-stack/wiki/Analyse)
 * 🔨 [Bouwen]()
-* 🔌 [Testen]()
+* 🔌 [Testen](https://github.com/EmonaSantiago/choices-choices-the-tech-stack/wiki/Testen-%F0%9F%9B%A0)
 
 ## Navigeer door deze Repository heen.
 * 💻 [Code](https://github.com/EmonaSantiago/choices-choices-the-tech-stack)
